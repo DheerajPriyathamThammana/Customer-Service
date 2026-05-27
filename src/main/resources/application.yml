@@ -1,0 +1,15 @@
+server:
+  post:9191
+spring:
+  application:
+    name:CUSTOMER-SERVICE
+  datasource:
+    driver-class-name: com.mysql.jdbc.Driver
+    url: JDBC:mysql://localhost:3306/demo
+    username: root
+    password: root
+  jpa:
+    hibernate.ddl-auto: update
+    generate-ddl: true
+    show-sql: true
+
